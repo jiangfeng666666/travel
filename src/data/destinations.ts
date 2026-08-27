@@ -334,9 +334,9 @@ export const destinations: Destination[] = [
     daysSuggested: '3–5 天',
     budget: '中低',
     tags: ['城市', '美食', '放松'],
-    hero: img('photo-1513415756790-2ac1bf9d2e4e'),
+    hero: img('photo-1527118731500-50726593f8db'),
     gallery: [
-      img('photo-1527118731500-50726593f8db'),
+      img('photo-1513415756790-2ac1bf9d2e4e'),
       img('photo-1552566626-52f8b828add9'),
       img('photo-1476224203421-9ac39bcb3327'),
     ],

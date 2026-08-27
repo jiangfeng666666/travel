@@ -78,7 +78,7 @@ export function DestinationPage() {
                 {categoryLabel[group.category]}
               </h2>
               {group.items.map((place) => (
-                <article className="place panel" key={place.id} style={{ padding: 0, overflow: 'hidden' }}>
+                <article className="place catalog panel" key={place.id} style={{ padding: 0, overflow: 'hidden' }}>
                   <div className="place-media">
                     <img src={place.image} alt={place.name} />
                   </div>

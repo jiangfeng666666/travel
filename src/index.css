@@ -421,6 +421,10 @@ img {
   margin-bottom: 12px;
 }
 
+.place.catalog {
+  grid-template-columns: 112px 1fr;
+}
+
 .place-media {
   width: 112px;
   height: 88px;

@@ -92,14 +92,12 @@ export function TripDetailPage() {
         <section>
           <div className="days-board">
             {days.map((day) => (
-              <button
+              <section
                 key={day}
-                type="button"
                 className="day-col"
                 onClick={() => setSelectedDay(day)}
                 style={{
                   outline: selectedDay === day ? '2px solid var(--terracotta)' : undefined,
-                  textAlign: 'left',
                   cursor: 'pointer',
                 }}
               >
@@ -151,7 +149,7 @@ export function TripDetailPage() {
                     </article>
                   ))
                 )}
-              </button>
+              </section>
             ))}
           </div>
         </section>
